@@ -11,7 +11,7 @@ Third-year Business Information Systems student in Egypt. I learn by building sm
 - Learning repos I keep adding to as I go
 
 **Background**
-- Business Information Systems, Higher Institute of Management & IT
+- Business Information Systems
 - Orange AI Hackathon (CREATIVA): best participant, top-5 team
 
 **Reach me**
